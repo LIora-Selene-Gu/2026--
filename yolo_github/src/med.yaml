@@ -1,0 +1,5 @@
+path: ../resource
+train: images     # 对应 resource/images
+val: images       # 验证集暂时相同
+names:
+  0: polyp
